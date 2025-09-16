@@ -1,0 +1,11 @@
+.product-img-box img{
+    width: 100%;
+}
+
+.product{
+    width: 20%;
+    background-color: blueviolet;
+    color: white;
+    padding: 20px;
+    border-radius: 6px;
+}
